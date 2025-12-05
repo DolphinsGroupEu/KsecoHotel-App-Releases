@@ -57,12 +57,6 @@
 
 ---
 
-## 🤝 Developed By
-
-**Enis Gjocaj**  
-🔗 [Website](https://enisgjocaj.pro)
-
----
 
 ## ⚠️ Internal Use Only
 
